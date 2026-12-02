@@ -1,5 +1,11 @@
 # 3xOSO
 
+<!-- CDL brand -->
+<a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="assets/cdl-mark.svg" alt="Circuit Drift Labs" width="48" height="48"></a>
+
+[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/) · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL_BRANDING.md)
+<!-- /CDL brand -->
+
 A visual three-oscillator synthesizer and learning tool, inspired by the workflow of FL Studio's 3x Osc.
 
 **Live:** https://djshellshoxxx.github.io/3xoso/
